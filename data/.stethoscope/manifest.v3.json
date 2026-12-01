@@ -1,10 +1,10 @@
 {
   "format": 3,
-  "generatedAt": "2026-11-30T07:09:51.202Z",
+  "generatedAt": "2026-12-01T15:06:13.994Z",
   "generator": {
     "actionVersion": "1.2.11",
     "integrationsVersion": "2.4.5",
-    "sourceSha": "8af263ce62775e68bc16b6c4ec708bba36aa49bc"
+    "sourceSha": "68bb7ba0759def9acc7e216b78744ea4d79239b3"
   },
   "adapters": [
     {
@@ -17,7 +17,7 @@
     },
     {
       "name": "last-fm",
-      "status": "succeeded"
+      "status": "failed"
     },
     {
       "name": "pocket-casts",
@@ -49,9 +49,14 @@
     }
   ],
   "v2Files": {
-    "pocket-casts-podcasts/daily/2026/11/30/listening-history.json": "02d0eda24b87fd32b736e92ada565db2b057e7774e76a829c2eab561cc0c21af",
-    "pocket-casts-podcasts/library.json": "f3cf274922202d25ea84327a9331a52fccebe02cb4f458a2f90d36f41bc00467",
-    "rescuetime-time-tracking/daily/2026/11/30/top-categories.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-    "rescuetime-time-tracking/daily/2026/11/30/top-overview.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    "pocket-casts-podcasts/daily/2026/12/01/listening-history.json": "02d0eda24b87fd32b736e92ada565db2b057e7774e76a829c2eab561cc0c21af",
+    "pocket-casts-podcasts/library.json": "ac289bfd9936bff855f68854b41c207849a92adea64accb95f0bb6b4c3c1d441",
+    "rescuetime-time-tracking/api.json": "b0155751b68702f6367e4b19bf3f1d1ebff2cf73eeaccadd2b6310f6c6fbe129",
+    "rescuetime-time-tracking/daily/2026/12/01/top-categories.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "rescuetime-time-tracking/daily/2026/12/01/top-overview.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "rescuetime-time-tracking/summary/top-categories/days/2026/12.json": "d9bac0a14437375dcfecd96da082397b11708b14af291889d7015973e5c5369f",
+    "rescuetime-time-tracking/summary/top-categories/weeks/2026/1.json": "bf705ab280e220c53ad001367e26f89e60b7bfb5d4c5f73d964264f8739577fe",
+    "rescuetime-time-tracking/summary/top-overview/days/2026/12.json": "d9bac0a14437375dcfecd96da082397b11708b14af291889d7015973e5c5369f",
+    "rescuetime-time-tracking/summary/top-overview/weeks/2026/1.json": "8272efdd04ff218e84a64730c9650c116a4ec475f3331245a04e411002b758c9"
   }
 }
